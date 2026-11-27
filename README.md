@@ -1,14 +1,3 @@
 ### hey 👋
 
-**Interests:**
-- reinforcement learning/Self distillation
-- kernel optimization
-- distributed training & inference
-
-
-**Key Achievements:**
-- Optimized zerobrew package manager 3.6x faster (6min → 1.7min) via racing cancellation and HTTP/2 tuning
-- Achieved 12.804us in NVIDIA FP4 GEMM kernel optimization hackathon on B200 using CuTe DSL
-- Core contributor to PrimeIntellect-ai Environments-Hub - built 6 evaluation environments for web agents, tool-use, evals
-
-**Open to collaborations.**
+<img width="375" height="311" alt="Screenshot 1948-09-06 at 10 00 05 PM" src="https://github.com/user-attachments/assets/38f0dda2-572f-49ac-915a-a0ba375a1cb8" />
